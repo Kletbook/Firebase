@@ -1295,11 +1295,7 @@ function App() {
           <p className="text-slate-300 text-lg">Log in om te spelen</p>
           <button
             onClick={() => {
-              if ((window as any).LoginWithReplit) {
-                (window as any).LoginWithReplit();
-              } else {
-                window.location.reload();
-              }
+              window.location.href = "/__replauthuser";
             }}
             className="w-full py-4 bg-blue-600 hover:bg-blue-500 rounded-xl font-bold transition text-lg"
           >
