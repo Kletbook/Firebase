@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FirebaseApp</string>
+    <string name="title_activity_main">FirebaseApp</string>
+    <string name="package_name">be.sebastien.firebaseapp</string>
+    <string name="custom_url_scheme">be.sebastien.firebaseapp</string>
+</resources>
